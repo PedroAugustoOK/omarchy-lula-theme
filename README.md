@@ -4,7 +4,7 @@ Um tema escuro para Omarchy, com superfícies em vinho quase preto, texto acolhe
 
 ![Apresentação do tema Lula](preview.png)
 
-*Paleta e wallpaper do tema.*
+*Primeiro wallpaper incluído no tema.*
 
 Conheça também a versão complementar: [Lula Light](https://github.com/PedroAugustoOK/omarchy-lula-light-theme).
 
