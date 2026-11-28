@@ -2,26 +2,27 @@
 
 A dark Omarchy theme with wine-black surfaces, warm text and a restrained red accent.
 
-![Lula preview](preview.png)
+![Lula theme artwork](preview.png)
 
-Its light sibling is [Lula Light](https://github.com/PedroAugustoOK/omarchy-lula-light-theme).
+Part of a pair with [Lula Light](https://github.com/PedroAugustoOK/omarchy-lula-light-theme).
 
 ## Install
 
 ```bash
 omarchy theme install https://github.com/PedroAugustoOK/omarchy-lula-theme
-omarchy theme bg next
 ```
 
-The first command installs and applies the theme. The second cycles through its wallpapers.
+This installs and applies the theme. To apply it later, run `omarchy theme set lula`. Use `omarchy theme bg next` to cycle through the three included wallpapers.
 
-## Included
+## What's included
 
-- `colors.toml` — the theme palette.
-- `backgrounds/` — the included wallpapers.
-- Root-level appearance files for Omarchy and the supported applications.
-- `preview.png` — theme artwork.
+- `colors.toml` defines the palette; Omarchy generates application configurations from it.
+- `backgrounds/` contains three wallpapers.
+- `icons.theme` selects `Yaru-red-dark`, if that icon theme is installed.
+- `unlock.png` contains artwork for compatible lock screens.
+
+Lock-screen behavior depends on the Omarchy version: current versions may use a blurred wallpaper and not display `unlock.png`. The bundled `preview-unlock.png`, when present, illustrates an older lock-screen layout.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+See [LICENSE](LICENSE) for the theme.
